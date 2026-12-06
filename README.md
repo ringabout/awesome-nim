@@ -144,6 +144,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 ### Editors
 - [moe](https://github.com/fox0430/moe) - A vim-like editor made with Nim, also supports C, Rust, Javascript, etc.
 - [Nev](https://github.com/Nimaoth/Nev) - A keyboard focused GUI and terminal text editor.
+- [NimRAD](https://github.com/Vyrnexis/NimRAD) - Delphi 7-style RAD IDE for building nimvcl GUI applications with a visual form designer, object inspector, and code editor.
 - [Nim Playground](https://play.nim-lang.org/) - Code and run Nim online.
 - [DoongJohn's Nim playground](https://doongjohn.github.io/nim-playground/) - An alternative implementation of the Nim playground.
 
