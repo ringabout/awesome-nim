@@ -373,6 +373,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 - [nimdataframe](https://github.com/qqtop/nimdataframe) - Dataframe for Nim.
 - [nimhdf5](https://github.com/Vindaar/nimhdf5) - Wrapper and some simple high-level bindings for the HDF5 library for Nim.
 - [mpfit](https://github.com/Vindaar/nim-mpfit) - A wrapper for the cMPFIT library for Nim.
+- [admiral](https://github.com/eyszu/admiral) - A web database manager for PostgreSQL, MySQL and MariaDB.
 
 
 ### Parsing
