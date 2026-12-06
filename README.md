@@ -571,6 +571,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 - [nimx](https://github.com/yglukhov/nimx) - Desktop, Mobile & Web GUI framework in Nim.
 - [NiGui](https://github.com/trustable-code/NiGui) - A cross-platform, desktop GUI toolkit.
+- [nimvcl](https://github.com/Vyrnexis/nimvcl) - Delphi VCL-style GUI library for Nim drawn with SDL3, featuring forms, layouts, actions, menus, docking, and compile-time form macros.
 - [ui](https://github.com/nim-lang/ui) - Wrapper for libui. Beginnings of what might become Nim's official UI library.
 - [uing](https://github.com/neroist/uing) - Wrapper & bindings for libui-ng, an updated and maintained fork of libui.
 - [iup](https://github.com/nim-lang/iup) - Wrapper for IUP. Beginnings of what might become Nim's official UI library.
