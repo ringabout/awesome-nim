@@ -548,6 +548,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 ### Terminal
 
+- [canaryfetch](https://github.com/axshx/canaryfetch) - Pacman status line showing pending updates and Arch news posted since your last upgrade.
 - [illwill](https://github.com/johnnovak/illwill) - Simple cross-platform terminal library inspired by (n)curses.
 - [niffler](https://github.com/gokr/niffler) - Command line AI assistant written in Nim.
 - [Nimmm](https://github.com/joachimschmidt557/nimmm) - A terminal file manager for Linux.
