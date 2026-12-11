@@ -804,6 +804,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 ### Build Systems / Package Management
 
+- [action-install-nim](https://github.com/iftech/action-install-nim/) - GitHub Action for installing Nim.
 - [Atlas](https://github.com/nim-lang/atlas) - The Atlas Package cloner. It manages an isolated workspace that contains projects and dependencies.
 - [ChooseNim](https://github.com/nim-lang/choosenim) - Installing and switching between Nim versions (à la rustup, pyenv).
 - [GrabNim](https://codeberg.org/janAkali/grabnim) - Install and switch between multiple Nim compiler versions. (Alternative to ChooseNim).
