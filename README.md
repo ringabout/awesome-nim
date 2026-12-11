@@ -647,8 +647,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 #### QUIC
 
-- [quic](https://github.com/status-im/nim-quic) - QUIC for Nim. This is very much a work in progress, and not yet in a usable state.
-- [ngtcp2](https://github.com/status-im/nim-ngtcp2) - A wrapper around ngtcp2: an effort to implement IETF QUIC protocol.
+- [nim-lsquic](https://github.com/iftech/nim-lsquic) - QUIC implementation for Nim based on lsquic, already used in production.
 
 
 #### Websockets
