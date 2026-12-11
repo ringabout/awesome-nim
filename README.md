@@ -98,6 +98,7 @@
   - [REPL](#repl)
   - [Binding Generators](#binding-generators)
   - [Build Systems / Package Management](#build-systems--package-management)
+  - [Continuous Integration](#continuous-integration)
   - [Logging](#logging)
   - [Testing](#testing)
   - [Fuzzing](#fuzzing)
@@ -804,7 +805,6 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 ### Build Systems / Package Management
 
-- [action-install-nim](https://github.com/iftech/action-install-nim/) - GitHub Action for installing Nim and Nimbus.
 - [Atlas](https://github.com/nim-lang/atlas) - The Atlas Package cloner. It manages an isolated workspace that contains projects and dependencies.
 - [ChooseNim](https://github.com/nim-lang/choosenim) - Installing and switching between Nim versions (à la rustup, pyenv).
 - [GrabNim](https://codeberg.org/janAkali/grabnim) - Install and switch between multiple Nim compiler versions. (Alternative to ChooseNim).
@@ -817,6 +817,10 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 - [nifty](https://github.com/h3rald/nifty) - A decentralized pseudo package manager and script runner.
 - [nsis](https://github.com/nim-libs/nsis) - Nim programming language setup tool.
 - [clue](https://github.com/openpeeps/clue) - An alternative package manager for Nim development.
+
+### Continuous Integration
+
+- [action-install-nim](https://github.com/iftech/action-install-nim/) - GitHub Action for installing Nim and Nimbus.
 
 ### Logging
 
