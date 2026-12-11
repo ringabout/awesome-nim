@@ -494,6 +494,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 - [chachachat](https://github.com/openpeeps/chachachat) - A simple, embeddable LLM client API with chat and RAG capabilities. Compatible with OpenAI API.
 - [kavel](https://github.com/hanshs474/kavel-nim) - Client for the Kavel image API: text-to-image and photo edits, with a free tier that needs no API key.
+- [luroa](https://github.com/ck1387/luroa-nim) - Nim 2.x library for dual-engine 1K-4K image sizing, synced-audio video specs, flat-rate plan modeling, and [AI video extender](https://luroa.ai/ai-video-extender) FFmpeg continuity helpers.
 
 
 ### Bigints
