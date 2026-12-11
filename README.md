@@ -868,6 +868,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 - [DrNim](https://nim-lang.org/docs/drnim.html) - Combines the Nim frontend with the Z3 proof engine, in order to allow verify/validate software.
 - [nimalyzer](https://github.com/thindil/nimalyzer) - Static code analyzer for Nim, inspired by AdaControl.
+- [nim-lint](https://github.com/iftech/nim-lint) - Linting toolkit with built-in and custom checks for Nim projects. [Apache-2.0/MIT] [Documentation](https://iftech.github.io/nim-lint/)
 
 ## Resources
 
