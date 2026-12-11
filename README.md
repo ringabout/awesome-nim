@@ -98,6 +98,7 @@
   - [REPL](#repl)
   - [Binding Generators](#binding-generators)
   - [Build Systems / Package Management](#build-systems--package-management)
+  - [Code Formatting](#code-formatting)
   - [Logging](#logging)
   - [Testing](#testing)
   - [Fuzzing](#fuzzing)
@@ -816,6 +817,10 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 - [nifty](https://github.com/h3rald/nifty) - A decentralized pseudo package manager and script runner.
 - [nsis](https://github.com/nim-libs/nsis) - Nim programming language setup tool.
 - [clue](https://github.com/openpeeps/clue) - An alternative package manager for Nim development.
+
+### Code Formatting
+
+- [nph](https://github.com/arnetheduck/nph) - Opinionated source code formatter for Nim. [Documentation](https://arnetheduck.github.io/nph/)
 
 ### Logging
 
