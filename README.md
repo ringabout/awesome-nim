@@ -492,6 +492,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 ### AI REST API clients
 
+- [autotouch](https://github.com/Autotouch-AI/autotouch-nim) - Official zero-dependency client SDK for the [Autotouch AI](https://www.autotouch.ai) B2B sales engagement REST API.
 - [chachachat](https://github.com/openpeeps/chachachat) - A simple, embeddable LLM client API with chat and RAG capabilities. Compatible with OpenAI API.
 - [kavel](https://github.com/hanshs474/kavel-nim) - Client for the Kavel image API: text-to-image and photo edits, with a free tier that needs no API key.
 
