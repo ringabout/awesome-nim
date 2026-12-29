@@ -280,6 +280,8 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 
 ## System Tools
 
+- [loadline](https://github.com/mrichman/loadline) - Cross-platform desktop system monitor using native OS APIs and the built-in system web view (~1 MB binary), with `--tui` and Prometheus `--serve` modes.
+
 ### Backups
 
 - [norg](https://codeberg.org/pswilde/norgbackup) - A portable wrapper for borg and restic.
