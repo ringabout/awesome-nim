@@ -130,7 +130,7 @@ Nim provides unique features for seamless and transparent interoperability with 
 - [Node.js](https://github.com/juancarlospaco/nodejs) - Node.js standard library for Nim.
 
 
-Also, unlike those above, which requires runtime dependancy, some pure-Nim libraries are implemented.
+Also, unlike those above, which requires runtime dependency, some pure-Nim libraries are implemented.
 
 - [pylib](https://github.com/nimpylib/pylib) - Pure Nim implementation for Python builtins, libraries and sugars.
 
