@@ -437,6 +437,7 @@ Also, unlike those above, which requires runtime dependancy, some pure-Nim libra
 - [wave](https://github.com/jiro4989/wave) - A tiny WAV sound module.
 - [parasound](https://github.com/paranim/parasound) - A library to provide Nim bindings for miniaudio and dr_wav.
 - [jacket](https://github.com/SpotlightKid/jacket) - A Nim wrapper for the libjack C library to write clients for the JACK audio server.
+- [kanti_tts](https://github.com/kantiai/kanti-tts-nim) - Offline English text to speech, engine and voice included in 254 KB.
 
 
 ### Images
